@@ -133,3 +133,181 @@ using namespace std;
 //
 // }
 // what
+
+
+//problem 11
+
+// int main() {
+//
+//     double var1 = 1.13e3;
+//     double var2 = 411e-4;
+//     cout << var1 <<" "<< var2 << endl;
+//
+// }
+//
+
+//problem 12
+
+// int main() {
+//
+//     int students;
+//     cout << "Enter number of students: ";
+//     cin >> students;
+//     cout << "First group has " << students/11 << endl;
+//     cout << "Last group has " << students%11 << endl;
+//
+// }
+
+//problem 13
+//
+// #include "math.h"
+//
+// int main() {
+//
+//     float length;
+//     cout << "Enter hexagon side length: ";
+//     cin >> length;
+//     cout << "Area: " << length*length*3*sqrt(3)/2 << " meters squared."<< endl;
+//
+// }
+
+//problem 14
+
+// int main() {
+//
+//     int num;
+//     cout << "Enter an integer: ";
+//     cin >> num;
+//     num = (((((num+1)*3)-14)/4)-1)%9;
+//     cout << num << endl;
+//
+// }
+
+//problem 15
+
+// int main() {
+//
+//     char gg = 'A';
+//     gg = gg+7;
+//     cout << gg;
+//     gg = gg-3;
+//     cout << gg;
+//     gg = gg+7;
+//     cout << gg<<gg;
+//     gg = gg+3;
+//     cout << gg;
+//     gg = gg-46;
+//     cout << gg;
+//
+// }
+
+//problem 16
+
+// int main() {
+//
+//     float x = 17;
+//     float y = 1;
+//
+//     cout << "z = " << (x+(++x))/((++y)*(++y));
+//
+// }
+
+//problem 17
+
+// int main() {
+//
+//     int x;
+//     int y;
+//     cin >> x >> y;
+//
+//     if (x == y) {cout << "1" << endl;}
+//     else {cout << "0" << endl;}
+// }
+
+//problem 18
+
+// int main() {
+//
+//     int a;
+//     int b;
+//     cout << "Please enter two integers separated by spaces: ";
+//     cin >> a >> b;
+//
+//     if (a < b && a < 140) {
+//         cout << "1" << endl;
+//     }
+//     else {
+//         cout << "0" << endl;
+//     }
+//
+// }
+
+
+//problem 19
+
+// int main() {
+//
+//     int a, b, c;
+//     cin >> a >> b >> c;
+//     if (a>b && a>c) {
+//         cout << "1" << endl;
+//     }
+//     else {cout<<"0"<<endl;}
+// }
+
+//problem 20
+
+// #include <list>
+// int main() {
+//
+//     list<int> numbers;
+//     int input;
+//     cout << "Please enter 5 integers (include negatives and zeroes) separated by spaces: ";
+//
+//     for (int i = 0; i < 5; i++) {
+//         cin >> input;
+//         numbers.push_back(input);
+//     }
+//
+//     bool flag = false;
+//
+//     for (int num : numbers) {
+//         if (num >= 0) {
+//             flag = true;
+//             break;
+//         }
+//     }
+//     cout << flag << endl;
+// }
+
+
+//problem 21
+
+// int main() {
+//
+//     int a, b;
+//     cin >> a >> b;
+//
+//     if (((a+b)>30) && ((a*b)>30)) {cout <<"1 ";}
+//     else {cout <<"0 ";}
+//
+//     if ((a+b-10)>30 && (a*(b-10))>30) {cout <<"1 ";}
+//     else {cout <<"0 ";}
+//
+//     if (a>30 || b>30) {cout <<"1 ";}
+//     else {cout <<"0 "<<endl;}
+//
+// }
+
+//problem 22
+
+// int main() {
+//
+//     float s, m;
+//     cout << "Enter Sardor and Mike's heights in cm and feet respectively: ";
+//     cin >> s >> m;
+//
+//     if ((m*30.48)>s) {cout<<1;}
+//     else {cout<<0;}
+//
+// }
